@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+:root {
+  --bg-alabaster: #f7f6f2;
+  --bg-mist: #f4f4f5;
+  --surface-white: #ffffff;
+  --ink-primary: #111111;
+  --ink-secondary: #52525b;
+  --ink-muted: #a1a1aa;
+  --border-hairline: rgba(0, 0, 0, 0.07);
+  --cta-dark: #18181b;
+  --accent-crimson: #d92d20;
+  --accent-sage: #16a34a;
+  --accent-sage-soft: #dcfce7;
+}
+
+@theme inline {
+  --color-alabaster: var(--bg-alabaster);
+  --color-mist: var(--bg-mist);
+  --color-surface: var(--surface-white);
+  --color-ink: var(--ink-primary);
+  --color-ink-secondary: var(--ink-secondary);
+  --color-ink-muted: var(--ink-muted);
+  --color-cta-dark: var(--cta-dark);
+  --color-crimson: var(--accent-crimson);
+  --color-sage: var(--accent-sage);
+  --color-sage-soft: var(--accent-sage-soft);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-serif: var(--font-instrument-serif);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-alabaster);
+  color: var(--ink-primary);
+  font-family: var(--font-geist-sans), -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Soft editorial card elevation */
+.editorial-card {
+  background: var(--surface-white);
+  border: 1px solid var(--border-hairline);
+  box-shadow: 0 4px 24px -4px rgba(0, 0, 0, 0.045);
+}
+
+.editorial-card-hover {
+  transition: box-shadow 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.editorial-card-hover:hover {
+  border-color: rgba(0, 0, 0, 0.12);
+  box-shadow: 0 12px 32px -8px rgba(0, 0, 0, 0.08);
+}
+
+/* Horizontal image fade into pure white card surface */
+.fade-right-white {
+  -webkit-mask-image: linear-gradient(to right, black 55%, transparent 100%);
+  mask-image: linear-gradient(to right, black 55%, transparent 100%);
+}
+
+/* Bottom image fade into pure white card surface */
+.fade-bottom-white {
+  -webkit-mask-image: linear-gradient(to bottom, black 62%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 62%, transparent 100%);
+}
+
+/* Hide scrollbar for clean horizontal carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

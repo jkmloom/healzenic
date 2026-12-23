@@ -1,4 +1,4 @@
-# Healzenic — Design Language & Animation System
+x # Healzenic — Design Language & Animation System
 
 This document defines the visual language, typography, color system, component patterns, and motion choreography for **Healzenic**, directly inspired by the two reference designs: **calm editorial minimalism, tactile white surfaces on warm/cool off-white canvases, serif-italic accents, organic biological imagery, and crisp micro-interactions**.
 
